@@ -1,0 +1,105 @@
+{
+  "shell": {
+    "window_title": "FPC 壽命預測",
+    "window_geometry": "1200x800"
+  },
+  "panels": {
+    "left_weight": 5,
+    "right_weight": 4,
+    "show_visual_panel": true,
+    "show_batch_panel": true,
+    "show_notes_panel": true,
+    "command_bar_position": "top",
+    "command_bar_orientation": "horizontal",
+    "command_button_width": 12,
+    "layer_action_button_width": 8,
+    "visual_title": "疊構與中性層示意",
+    "result_title": "單筆結果",
+    "batch_title": "批次比較結果",
+    "visual_canvas_height": 220,
+    "result_table_height": 10,
+    "batch_table_height": 8
+  },
+  "designer": {
+    "enabled": true,
+    "surface_width": 560,
+    "surface_height": 320,
+    "selected_group": "command",
+    "groups": {
+      "command": {
+        "predict_current": {
+          "text": "預測壽命",
+          "x": 0,
+          "y": 0,
+          "w": 110,
+          "h": 30
+        },
+        "add_current_to_batch": {
+          "text": "加入結果清單",
+          "x": 132,
+          "y": 12,
+          "w": 120,
+          "h": 30
+        },
+        "clear_batch_results": {
+          "text": "清空批次結果",
+          "x": 262,
+          "y": 12,
+          "w": 120,
+          "h": 30
+        },
+        "copy_batch_table": {
+          "text": "複製批次表格",
+          "x": 392,
+          "y": 12,
+          "w": 120,
+          "h": 30
+        }
+      },
+      "layer": {
+        "add_layer": {
+          "text": "新增層",
+          "x": 12,
+          "y": 12,
+          "w": 78,
+          "h": 28
+        },
+        "delete_layer": {
+          "text": "刪除層",
+          "x": 100,
+          "y": 12,
+          "w": 78,
+          "h": 28
+        },
+        "move_up": {
+          "text": "上移",
+          "x": 188,
+          "y": 12,
+          "w": 78,
+          "h": 28
+        },
+        "move_down": {
+          "text": "下移",
+          "x": 276,
+          "y": 12,
+          "w": 78,
+          "h": 28
+        },
+        "reset_layers": {
+          "text": "重設",
+          "x": 364,
+          "y": 12,
+          "w": 78,
+          "h": 28
+        },
+        "apply_row_edits": {
+          "text": "套用到選取列",
+          "x": 452,
+          "y": 12,
+          "w": 96,
+          "h": 28
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "frame": {
+    "title": "wxPython Safe UI Template",
+    "size": [
+      980,
+      640
+    ]
+  },
+  "content": {
+    "padding": 16,
+    "row_gap": 10,
+    "button_gap": 8
+  },
+  "form_fields": [
+    {
+      "id": "sample_id",
+      "label": "Sample ID",
+      "default": "GUI_TEST"
+    },
+    {
+      "id": "radius",
+      "label": "Radius",
+      "default": "2.0"
+    },
+    {
+      "id": "operator",
+      "label": "Operator",
+      "default": ""
+    }
+  ],
+  "buttons": [
+    {
+      "id": "btn_preview",
+      "label": "預覽",
+      "handler": "on_preview_clicked",
+      "min_size": [
+        120,
+        36
+      ]
+    },
+    {
+      "id": "btn_reset",
+      "label": "重設",
+      "handler": "on_reset_clicked",
+      "min_size": [
+        120,
+        36
+      ]
+    },
+    {
+      "id": "btn_export",
+      "label": "匯出設定",
+      "handler": "on_export_clicked",
+      "min_size": [
+        120,
+        36
+      ]
+    }
+  ],
+  "notes": {
+    "id": "notes_output",
+    "label": "輸出面板"
+  }
+}

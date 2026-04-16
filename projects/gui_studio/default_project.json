@@ -1,0 +1,147 @@
+{
+  "project": {
+    "name": "laptop_safe_workbench",
+    "window_title": "Laptop Safe Workbench",
+    "window_width": 1280,
+    "window_height": 760,
+    "accent": "#2563eb",
+    "surface": "#f4f7fb",
+    "card": "#ffffff",
+    "text": "#142033"
+  },
+  "header": {
+    "eyebrow": "INTERNAL TOOL / SAFE LAYOUT",
+    "title": "GUI Studio Starter",
+    "subtitle": "Compact layout for 15 to 17 inch laptops. Keep actions clear, cards tidy, and behavior separated."
+  },
+  "sections": [
+    {
+      "id": "sec_summary",
+      "title": "Summary Strip",
+      "role": "summary",
+      "x": 24,
+      "y": 96,
+      "w": 1232,
+      "h": 92
+    },
+    {
+      "id": "sec_inputs",
+      "title": "Input Controls",
+      "role": "form",
+      "x": 24,
+      "y": 208,
+      "w": 356,
+      "h": 516
+    },
+    {
+      "id": "sec_results",
+      "title": "Result & Notes",
+      "role": "output",
+      "x": 396,
+      "y": 208,
+      "w": 860,
+      "h": 516
+    }
+  ],
+  "controls": [
+    {
+      "id": "lbl_sample",
+      "type": "label",
+      "text": "Sample ID",
+      "section_id": "sec_inputs",
+      "x": 18,
+      "y": 28,
+      "w": 100,
+      "h": 24,
+      "action": ""
+    },
+    {
+      "id": "entry_sample",
+      "type": "entry",
+      "text": "GUI_TEST",
+      "section_id": "sec_inputs",
+      "x": 126,
+      "y": 24,
+      "w": 200,
+      "h": 32,
+      "action": ""
+    },
+    {
+      "id": "lbl_config",
+      "type": "label",
+      "text": "Config Path",
+      "section_id": "sec_inputs",
+      "x": 18,
+      "y": 76,
+      "w": 100,
+      "h": 24,
+      "action": ""
+    },
+    {
+      "id": "entry_config",
+      "type": "entry",
+      "text": "configs/default.yaml",
+      "section_id": "sec_inputs",
+      "x": 126,
+      "y": 72,
+      "w": 200,
+      "h": 32,
+      "action": ""
+    },
+    {
+      "id": "btn_run",
+      "type": "button",
+      "text": "Run Check",
+      "section_id": "sec_inputs",
+      "x": 18,
+      "y": 116,
+      "w": 134,
+      "h": 36,
+      "action": "on_run_check"
+    },
+    {
+      "id": "btn_export",
+      "type": "button",
+      "text": "Export Shell",
+      "section_id": "sec_inputs",
+      "x": 164,
+      "y": 116,
+      "w": 160,
+      "h": 36,
+      "action": "on_export_shell"
+    },
+    {
+      "id": "txt_notes",
+      "type": "textbox",
+      "text": "Live notes, validation messages, and output summaries can stay here.",
+      "section_id": "sec_results",
+      "x": 18,
+      "y": 24,
+      "w": 824,
+      "h": 210,
+      "action": ""
+    },
+    {
+      "id": "tbl_results",
+      "type": "table",
+      "text": "Result table placeholder",
+      "section_id": "sec_results",
+      "x": 18,
+      "y": 248,
+      "w": 824,
+      "h": 186,
+      "action": ""
+    },
+    {
+      "id": "btn_copy",
+      "type": "button",
+      "text": "Copy Table",
+      "section_id": "sec_results",
+      "x": 18,
+      "y": 450,
+      "w": 126,
+      "h": 36,
+      "action": "on_copy_table"
+    }
+  ]
+}

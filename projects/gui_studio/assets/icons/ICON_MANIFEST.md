@@ -1,0 +1,84 @@
+# GUI Studio Icon Set
+
+These icons were drawn programmatically for the internal GUI Studio editor.
+
+## Files
+
+- `load`
+  - label: `Load`
+  - files: `24/load.png`, `32/load.png`, `64/load.png`
+- `apply_project`
+  - label: `Apply Project`
+  - files: `24/apply_project.png`, `32/apply_project.png`, `64/apply_project.png`
+- `save_json`
+  - label: `Save JSON`
+  - files: `24/save_json.png`, `32/save_json.png`, `64/save_json.png`
+- `reset`
+  - label: `Reset`
+  - files: `24/reset.png`, `32/reset.png`, `64/reset.png`
+- `add_section`
+  - label: `Add Section`
+  - files: `24/add_section.png`, `32/add_section.png`, `64/add_section.png`
+- `add_label`
+  - label: `Add Label`
+  - files: `24/add_label.png`, `32/add_label.png`, `64/add_label.png`
+- `add_entry`
+  - label: `Add Entry`
+  - files: `24/add_entry.png`, `32/add_entry.png`, `64/add_entry.png`
+- `add_button`
+  - label: `Add Button`
+  - files: `24/add_button.png`, `32/add_button.png`, `64/add_button.png`
+- `add_combobox`
+  - label: `Add Combobox`
+  - files: `24/add_combobox.png`, `32/add_combobox.png`, `64/add_combobox.png`
+- `add_textbox`
+  - label: `Add Textbox`
+  - files: `24/add_textbox.png`, `32/add_textbox.png`, `64/add_textbox.png`
+- `add_table`
+  - label: `Add Table`
+  - files: `24/add_table.png`, `32/add_table.png`, `64/add_table.png`
+- `duplicate`
+  - label: `Duplicate`
+  - files: `24/duplicate.png`, `32/duplicate.png`, `64/duplicate.png`
+- `delete`
+  - label: `Delete`
+  - files: `24/delete.png`, `32/delete.png`, `64/delete.png`
+- `nudge_left`
+  - label: `Nudge Left`
+  - files: `24/nudge_left.png`, `32/nudge_left.png`, `64/nudge_left.png`
+- `nudge_up`
+  - label: `Nudge Up`
+  - files: `24/nudge_up.png`, `32/nudge_up.png`, `64/nudge_up.png`
+- `nudge_down`
+  - label: `Nudge Down`
+  - files: `24/nudge_down.png`, `32/nudge_down.png`, `64/nudge_down.png`
+- `nudge_right`
+  - label: `Nudge Right`
+  - files: `24/nudge_right.png`, `32/nudge_right.png`, `64/nudge_right.png`
+- `resize_w_plus`
+  - label: `Resize W+`
+  - files: `24/resize_w_plus.png`, `32/resize_w_plus.png`, `64/resize_w_plus.png`
+- `resize_w_minus`
+  - label: `Resize W-`
+  - files: `24/resize_w_minus.png`, `32/resize_w_minus.png`, `64/resize_w_minus.png`
+- `resize_h_plus`
+  - label: `Resize H+`
+  - files: `24/resize_h_plus.png`, `32/resize_h_plus.png`, `64/resize_h_plus.png`
+- `resize_h_minus`
+  - label: `Resize H-`
+  - files: `24/resize_h_minus.png`, `32/resize_h_minus.png`, `64/resize_h_minus.png`
+- `open_preview`
+  - label: `Open Preview`
+  - files: `24/open_preview.png`, `32/open_preview.png`, `64/open_preview.png`
+- `apply_selection`
+  - label: `Apply Selection`
+  - files: `24/apply_selection.png`, `32/apply_selection.png`, `64/apply_selection.png`
+- `center_parent`
+  - label: `Center In Parent`
+  - files: `24/center_parent.png`, `32/center_parent.png`, `64/center_parent.png`
+- `export_bundle`
+  - label: `Export Bundle`
+  - files: `24/export_bundle.png`, `32/export_bundle.png`, `64/export_bundle.png`
+- `copy_project_json`
+  - label: `Copy Project JSON`
+  - files: `24/copy_project_json.png`, `32/copy_project_json.png`, `64/copy_project_json.png`
